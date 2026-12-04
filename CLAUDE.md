@@ -111,6 +111,7 @@ El cliente registra los prompts **a mano** en `prompts.md`. Claude debe controla
 - Ramas de trabajo: `feature/AB<id>-<slug>`, `fix/AB<id>-<slug>`, `docs/<slug>`, `chore/<slug>` → PR a `main`. Nunca commitear a `main` directo.
 - **Ramas de entrega (exigidas por el máster, iniciales `CM`)**: se crean desde `main` en la fecha de cada entrega y no se tocan después:
   `feature/entrega-1-CM` (vie 02/01/2027) · `feature/entrega-2-CM` (vie 05/03/2027) · `final-project-CM` (mar 23/03/2027).
+- **Después de cada entrega el cliente completa el formulario** https://lidr.typeform.com/proyectoai4devs (sin él la entrega no existe).
 - Remotos: `origin` = fork `chrmelon/AI4Devs-finalproject-agendia` · `upstream` = `LIDR-academy-temp/AI4Devs-finalproject`.
 - El repo es **público**: nada de secretos, datos reales ni credenciales que no sean de prueba (gitleaks en CI).
 - Cobertura mínima: **80 %** en `api/` y `ai-service/`; tests de lógica clave en `frontend/`.

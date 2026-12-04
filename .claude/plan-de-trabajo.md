@@ -76,16 +76,16 @@ Niveles detallados en `CLAUDE.md` → "Niveles de implementación".
 | 2 | **UX / mockups** | 14–19 dic | ux-ui | Flujos, design system, mockups navegables widget + CRM, capturas |
 | 3 | **Arquitectura y datos** | 20–27 dic | arquitecto, dba, security-auditor | `02-arquitectura` (C4, secuencia, infra, seguridad), **threat model STRIDE**, ADRs, `03-modelo-de-datos`, `04-api` (OpenAPI) |
 | 4 | **Tickets y plan de pruebas** | 28–31 dic | tech-lead, qa-lead, docs-writer | `06-tickets` (≥1 BE, FE, DB), plan de testing, readme completo, prompts.md · checklist-entrega |
-| **E1** | **Entrega 1 — Documentación** | **vie 02/01/2027** | | rama `feature/entrega-1-CM` |
+| **E1** | **Entrega 1 — Documentación** | **vie 02/01/2027** | | rama `feature/entrega-1-CM` + formulario Typeform |
 | 5 | **Scaffolding + CI** | 05–11 ene | devops, tech-lead | Monorepo, 3 servicios con /health, docker compose + modo demo, front en modo mocks, CI con cobertura visible, Prisma + seed, usuarios de BD por servicio, X-Request-Id, Problem Details, CI verde con Trivy/gitleaks/Renovate |
 | 6 | **Sprint 1** | 12–25 ene | dev-backend, dba, dev-frontend | Auth (tokens en memoria + cookie httpOnly con rotación), tenant automático, negocio, servicios, horarios, disponibilidad, turnos con máquina de estados (HU-03 parcial) |
 | 7 | **Sprint 2** | 26 ene–08 feb | ia-engineer, dev-frontend, dev-backend | Grafo LangGraph (clasificar → agente → confirmar → ejecutar) + Langfuse + widget de chat → **HU-01 E2E** |
 | 8 | **Sprint 3** | 09–22 feb | dev-frontend, dev-backend | Agenda CRM completa (HU-03) + conversaciones/clientes con exportar/suprimir y consentimientos (HU-04) + OTP y cancelar/reprogramar por chat |
 | 9 | **Estabilización + deploy staging** | 23 feb–04 mar | devops, qa-lead, code-reviewer | Railway (railway.toml, staging + production), tests integración, docs actualizados · checklist-entrega |
-| **E2** | **Entrega 2 — Código funcional** | **vie 05/03/2027** | | rama `feature/entrega-2-CM` |
+| **E2** | **Entrega 2 — Código funcional** | **vie 05/03/2027** | | rama `feature/entrega-2-CM` + formulario Typeform |
 | 10 | **Sprint 4** | 06–14 mar | ia-engineer, dev-backend | Nodo FAQ con RAG híbrido + caché semántica (HU-02) + recordatorios con pg-boss (HU-05) + presupuesto de tokens + evals RAG/LLM + informe de costos |
 | 11 | **QA, seguridad y cierre** | 15–21 mar | e2e-tester, security-auditor, docs-writer | E2E Playwright, evals LLM, cobertura, hardening (RLS, CSP del widget, Sentry/OTel si da el tiempo), retención RGPD, revisión STRIDE, video 2–3 min, credenciales de prueba |
-| **E3** | **Entrega 3 — Final** | **mar 23/03/2027** | | rama `final-project-CM` |
+| **E3** | **Entrega 3 — Final** | **mar 23/03/2027** | | rama `final-project-CM` + formulario Typeform |
 
 Por cada historia, ciclo SDD: `/openspec-propose` → aprobación del cliente → `/openspec-apply-change` (skill de rol)
 → unit/integration/e2e-tester → code-reviewer + security-auditor → `/openspec-verify-change` → PR → archive →

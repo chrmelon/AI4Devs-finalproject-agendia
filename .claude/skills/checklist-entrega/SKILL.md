@@ -18,6 +18,12 @@ Revisar el repositorio (no suponer) y reportar ✅ / ⚠️ / ❌ por ítem con 
   | Final | `final-project-CM` | mar 23/03/2027 |
 - Verificar que la rama existe en el remoto (`git ls-remote --heads origin <rama>`) y que las iniciales están en el nombre.
 - Recomendado: crear la rama 1–2 días antes de la fecha límite, no el mismo día.
+- **Formulario obligatorio después de CADA entrega**: https://lidr.typeform.com/proyectoai4devs
+  "El formulario genera una alerta que activa el flujo de revisión. **Sin formulario, la entrega no existe formalmente.**"
+  Lo completa **el cliente** (Claude no rellena formularios en su nombre). Claude prepara los datos a pegar
+  (URL del fork, nombre exacto de la rama, URL de despliegue/video si aplica, credenciales de prueba) y al final del
+  checklist pregunta explícitamente: **"¿Completaste el formulario de Typeform?"** — la entrega no se da por cerrada sin un sí.
+- `prompts.md` es obligatorio en todas las entregas.
 
 ## Entrega 1 — Documentación técnica (0 % código) · viernes 02/01/2027
 - [ ] `readme.md` §0 ficha completa (nombre, proyecto, descripción, URLs)
@@ -31,6 +37,7 @@ Revisar el repositorio (no suponer) y reportar ✅ / ⚠️ / ❌ por ítem con 
 - [ ] Stack tecnológico explícito
 - [ ] `prompts.md` con registro inicial de prompts por sección
 - [ ] Rama `feature/entrega-1-CM` creada desde `main` y pusheada al fork
+- [ ] **Formulario de Typeform completado** (sin él la entrega no existe)
 
 ## Entrega 2 — Código funcional · viernes 05/03/2027
 - [ ] Todo lo de Entrega 1 actualizado
@@ -39,6 +46,7 @@ Revisar el repositorio (no suponer) y reportar ✅ / ⚠️ / ❌ por ítem con 
 - [ ] CI de GitHub Actions en verde
 - [ ] `prompts.md` actualizado (desarrollo)
 - [ ] Rama `feature/entrega-2-CM` creada desde `main` y pusheada
+- [ ] **Formulario de Typeform completado** (sin él la entrega no existe)
 
 ## Entrega 3 — Final · martes 23/03/2027
 - [ ] 3–5 funcionalidades must-have 100 % operativas
@@ -53,3 +61,4 @@ Revisar el repositorio (no suponer) y reportar ✅ / ⚠️ / ❌ por ítem con 
 - [ ] `prompts.md`: herramientas, modelos, contexto avanzado, 3–5 prompts clave, criterio humano
 - [ ] Changes de OpenSpec archivados; specs en `openspec/specs/` reflejan el sistema
 - [ ] Rama `final-project-CM` creada desde `main` y pusheada
+- [ ] **Formulario de Typeform completado** (sin él la entrega no existe)
