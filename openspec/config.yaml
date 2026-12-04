@@ -1,0 +1,48 @@
+schema: spec-driven
+
+context: |
+  Language: es
+  Producto: Agendia — SaaS de agendamiento de citas por chat con IA + mini CRM.
+  All artifacts must be written in es.
+  Monorepo con tres servicios: frontend/ (React+Vite+TS, :5173), api/ (NestJS+Prisma, :3000),
+  ai-service/ (FastAPI+Claude, :8000). PostgreSQL+pgvector. El frontend sólo llama a la API.
+  Multi-tenant por businessId: todo requisito sobre datos de negocio debe indicar el aislamiento por tenant.
+  RGPD aplica: indicar qué datos personales toca cada cambio y cómo se protegen.
+  Cada change debe referenciar el work item de Azure Boards (AB#<id>) y la historia de usuario (HU-xx).
+  Identificadores de código en inglés; prosa en español.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+rules:
+  proposal:
+    - Indicar historia de usuario (HU-xx), work item AB#<id> y prioridad MoSCoW.
+    - Declarar explícitamente qué queda fuera de alcance.
+  specs:
+    - Escenarios en formato Given/When/Then (Dado/Cuando/Entonces) verificables por tests.
+    - Para comportamiento del LLM, especificar criterios flexibles (estructura, campos, reglas), no texto exacto.
+  design:
+    - Indicar servicios afectados (frontend/api/ai-service/db) y contratos entre ellos.
+  tasks:
+    - Tareas de máximo ~2 horas, agrupadas por servicio.
+    - Incluir tareas de tests unitarios, de integración y, si toca el flujo principal, E2E.
+    - Incluir tarea final de documentación (docs/ y readme.md) y de registro en prompts.md.
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
